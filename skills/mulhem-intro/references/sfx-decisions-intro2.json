@@ -1,0 +1,2669 @@
+{
+ "sequence": "الفيديو - 02 (stored name «02 - الفيديو», UID 72493514-b623-4b56-b15e-c94ee07bae18)",
+ "project": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/02 - المقدمة الثانية/01-Projects/01-Premiere Pro/02 - المقدمة الثانية_1.prproj",
+ "fps": 25,
+ "sequence_length_s": 54.28,
+ "offset_note": "V1/A1 = '02 - المقدمة الثانية_1 Linked Comp 01.mp4' (render of AE comp «02 - المقدمة الثانية_1 Linked Comp 01», 54.32 s, rendered 2026-11-30 23:45) placed at seq 0.00 with in-point 0.00, out 54.28. Render starts at comp 0 (cuts at 5.84/14.24/25.72/40.08 match the AE layer list exactly) → sequence time = comp time = render time, offset 0. Dialogue (render time vs camera-source time): 0-25.72 src+0; 25.72-40.08 src-0.84; 40.08-47.32 src-2.52; 47.32-50.24 src-6.08; 50.24-54.28 src-7.20 (measured by audio correlation). WARNING: the render's last section (from 47.32) does not match the later AE edits listed in the brief (e.g. «نحن عرب!» 51.24): in this render «لماذا» appears 47.52, «نحن عرب!» 50.44. All times here follow the RENDER; if the comp is re-rendered, shift the events after 47.32.",
+ "tracks": {
+  "A1": "dialogue (audio of the rendered V1 mp4) — untouched except clip-gain dips under echoes (see voice_echo.dry_duck)",
+  "A2": "one-off specials: voice-echo nests, literal foley, B-roll native audio, first fire hit",
+  "A3": "sub drops (Japanese Scent) + foley + misc",
+  "A4": "booms + long whooshes + airplane",
+  "A5": "UI click Menu_2 (text line 1)",
+  "A6": "UI tick-triplet Menu_5 (text line 2) + echo nests",
+  "A7": "woosh layer 1 (Woosh 01 / Swoosh 03) + misc booms/counter",
+  "A8": "woosh layer 2 + risers",
+  "A9-A15": "\"pack\" stack (Copied_3 reels SFX pack: risers, whooshes, shine, impact) used only for the 2 biggest moments",
+  "A16": "pad / music bed"
+ },
+ "levels_note": "Clip Volume is 0 dB on every clip (no volume keyframes); all level work is done with clip Gain. Track faders not readable via XML/MCP (assumed 0 dB).",
+ "clips": [
+  {
+   "id": "c001",
+   "event": "Whole piece — pad bed",
+   "event_time_s": 0.0,
+   "track": "A16",
+   "seq_start_s": 0.0,
+   "seq_end_s": 54.28,
+   "seq_start_tc": "00:00:00:00",
+   "duration_s": 54.28,
+   "source_name": "باد 3.wav",
+   "source_path": "/Users/user/Downloads/باد 3.wav",
+   "source_in_s": 7.96,
+   "source_out_s": 62.24,
+   "speed": 1.0,
+   "gain_db": -4.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.096098817884922028"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #0 (A16 @ 0.0s, bed: ambient pad / music bed)",
+   "note": ""
+  },
+  {
+   "id": "c002",
+   "event": "Opening light-leak flash (0.00-1.16)",
+   "event_time_s": 0.0,
+   "track": "A2",
+   "seq_start_s": 0.0,
+   "seq_end_s": 1.12,
+   "seq_start_tc": "00:00:00:00",
+   "duration_s": 1.12,
+   "source_name": "Fire Burst .mp3",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/Nasheeds/HALAL SOUNDS/SFX/Fire Burst .mp3",
+   "source_in_s": 0.48,
+   "source_out_s": 1.6,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #1 (A2 @ 0.0s, open_leak: fire impact (attack swell))",
+   "note": ""
+  },
+  {
+   "id": "c003",
+   "event": "Opening light-leak flash (0.00-1.16)",
+   "event_time_s": 0.0,
+   "track": "A4",
+   "seq_start_s": 0.0,
+   "seq_end_s": 3.8,
+   "seq_start_tc": "00:00:00:00",
+   "duration_s": 3.8,
+   "source_name": "Fire Whoosh.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/DV SFX/Whoosh/Fire Whoosh.wav",
+   "source_in_s": 0.8,
+   "source_out_s": 4.6,
+   "speed": 1.0,
+   "gain_db": -14.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #2 (A4 @ 0.0s, open_leak: fire whoosh)",
+   "note": ""
+  },
+  {
+   "id": "c004",
+   "event": "First text of the video «من كان مبتدئًا» (first visible 2.00)",
+   "event_time_s": 2.0,
+   "track": "A7",
+   "seq_start_s": 1.44,
+   "seq_end_s": 2.96,
+   "seq_start_tc": "00:00:01:11",
+   "duration_s": 1.52,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.234,
+   "speed": 1.47,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #5 (A7 @ 2.8s, txt1a: soft woosh (sped 1.47x))",
+   "note": ""
+  },
+  {
+   "id": "c005",
+   "event": "«من كان مبتدئًا» (2.00) — line-1 click A",
+   "event_time_s": 2.0,
+   "track": "A5",
+   "seq_start_s": 1.88,
+   "seq_end_s": 2.08,
+   "seq_start_tc": "00:00:01:22",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c006",
+   "event": "«من كان مبتدئًا» (2.00) — line-1 click B",
+   "event_time_s": 2.0,
+   "track": "A5",
+   "seq_start_s": 2.08,
+   "seq_end_s": 2.72,
+   "seq_start_tc": "00:00:02:02",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c007",
+   "event": "«في العربية» (3.20) — line-2 tick 1/3",
+   "event_time_s": 3.2,
+   "track": "A6",
+   "seq_start_s": 3.08,
+   "seq_end_s": 3.36,
+   "seq_start_tc": "00:00:03:02",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c008",
+   "event": "«في العربية» (3.20) — line-2 tick 2/3",
+   "event_time_s": 3.2,
+   "track": "A6",
+   "seq_start_s": 3.36,
+   "seq_end_s": 3.48,
+   "seq_start_tc": "00:00:03:09",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c009",
+   "event": "«في العربية» (3.20) — line-2 tick 3/3",
+   "event_time_s": 3.2,
+   "track": "A6",
+   "seq_start_s": 3.48,
+   "seq_end_s": 4.0,
+   "seq_start_tc": "00:00:03:12",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c010",
+   "event": "Punch-in zoom + dark flash 3.80-5.00 (motion peak 4.44)",
+   "event_time_s": 3.8,
+   "track": "A7",
+   "seq_start_s": 3.56,
+   "seq_end_s": 5.6,
+   "seq_start_tc": "00:00:03:14",
+   "duration_s": 2.04,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.824,
+   "speed": 0.897,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #96 (A7 @ 67.84s, bars68: soft woosh (0.897x))",
+   "note": ""
+  },
+  {
+   "id": "c011",
+   "event": "Punch-in zoom + dark flash 3.80-5.00 (motion peak 4.44)",
+   "event_time_s": 3.8,
+   "track": "A8",
+   "seq_start_s": 3.68,
+   "seq_end_s": 5.44,
+   "seq_start_tc": "00:00:03:17",
+   "duration_s": 1.76,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.76,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #97 (A8 @ 67.84s, bars68: soft woosh)",
+   "note": ""
+  },
+  {
+   "id": "c012",
+   "event": "«فهو مبتدئ» (4.00) — line-1 click A",
+   "event_time_s": 4.0,
+   "track": "A5",
+   "seq_start_s": 3.88,
+   "seq_end_s": 4.08,
+   "seq_start_tc": "00:00:03:22",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c013",
+   "event": "«فهو مبتدئ» (4.00) — line-1 click B",
+   "event_time_s": 4.0,
+   "track": "A5",
+   "seq_start_s": 4.08,
+   "seq_end_s": 4.72,
+   "seq_start_tc": "00:00:04:02",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c014",
+   "event": "«في الشريعة» (4.68) — line-2 tick 1/3",
+   "event_time_s": 4.68,
+   "track": "A6",
+   "seq_start_s": 4.56,
+   "seq_end_s": 4.84,
+   "seq_start_tc": "00:00:04:14",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c015",
+   "event": "«في الشريعة» thesis line (4.68) — boom alone (as ref 4.4 s)",
+   "event_time_s": 4.68,
+   "track": "A4",
+   "seq_start_s": 4.76,
+   "seq_end_s": 6.68,
+   "seq_start_tc": "00:00:04:19",
+   "duration_s": 1.92,
+   "source_name": "Boom 011.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /Boom 011.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.92,
+   "speed": 1.0,
+   "gain_db": -6.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #42 (A4 @ 15.92s, bars16: boom)",
+   "note": ""
+  },
+  {
+   "id": "c016",
+   "event": "«في الشريعة» (4.68) — line-2 tick 2/3",
+   "event_time_s": 4.68,
+   "track": "A6",
+   "seq_start_s": 4.84,
+   "seq_end_s": 4.96,
+   "seq_start_tc": "00:00:04:21",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c017",
+   "event": "«في الشريعة» (4.68) — line-2 tick 3/3",
+   "event_time_s": 4.68,
+   "track": "A6",
+   "seq_start_s": 4.96,
+   "seq_end_s": 5.48,
+   "seq_start_tc": "00:00:04:24",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 7.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c018",
+   "event": "«إدخال اللغة الأجنبية» (7.08) — line-1 click A",
+   "event_time_s": 7.08,
+   "track": "A5",
+   "seq_start_s": 6.96,
+   "seq_end_s": 7.16,
+   "seq_start_tc": "00:00:06:24",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c019",
+   "event": "«إدخال اللغة الأجنبية» (7.08) — line-1 click B",
+   "event_time_s": 7.08,
+   "track": "A5",
+   "seq_start_s": 7.16,
+   "seq_end_s": 7.8,
+   "seq_start_tc": "00:00:07:04",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c020",
+   "event": "Red tint + bars 12.04 → «قد يكون مضرًّا» 12.76 — woosh pair peaking on text",
+   "event_time_s": 12.76,
+   "track": "A7",
+   "seq_start_s": 11.88,
+   "seq_end_s": 13.92,
+   "seq_start_tc": "00:00:11:22",
+   "duration_s": 2.04,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.824,
+   "speed": 0.897,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #96 (A7 @ 67.84s, bars68: soft woosh (0.897x))",
+   "note": ""
+  },
+  {
+   "id": "c021",
+   "event": "Red tint + bars 12.04 → «قد يكون مضرًّا» 12.76 — woosh pair peaking on text",
+   "event_time_s": 12.76,
+   "track": "A8",
+   "seq_start_s": 12.0,
+   "seq_end_s": 13.76,
+   "seq_start_tc": "00:00:12:00",
+   "duration_s": 1.76,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.76,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #97 (A8 @ 67.84s, bars68: soft woosh)",
+   "note": ""
+  },
+  {
+   "id": "c022",
+   "event": "«قد يكون مضرًّا» (12.76) — line-2 tick 1/3",
+   "event_time_s": 12.76,
+   "track": "A6",
+   "seq_start_s": 12.64,
+   "seq_end_s": 12.92,
+   "seq_start_tc": "00:00:12:16",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c023",
+   "event": "«قد يكون مضرًّا» emphasis (12.76) — sub drop",
+   "event_time_s": 12.76,
+   "track": "A3",
+   "seq_start_s": 12.76,
+   "seq_end_s": 18.84,
+   "seq_start_tc": "00:00:12:19",
+   "duration_s": 6.08,
+   "source_name": "Artlist Original - Japanese Scent - Deep Percussion Impact Sub Drop Reverberant.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/01 - المقدمة الأولى | بودكاست ملهم/02-Assets/5-Audio Files/2-SFX/اختيار - هيت وبوم ورايزر/2 - ديب وبوم/Artlist Original - Japanese Scent - Deep Percussion Impact Sub Drop Reverberant.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 6.08,
+   "speed": 1.0,
+   "gain_db": -9.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #41 (A3 @ 15.84s, bars16: sub drop / deep impact)",
+   "note": ""
+  },
+  {
+   "id": "c024",
+   "event": "«قد يكون مضرًّا» emphasis (12.76) — boom",
+   "event_time_s": 12.76,
+   "track": "A4",
+   "seq_start_s": 12.84,
+   "seq_end_s": 14.76,
+   "seq_start_tc": "00:00:12:21",
+   "duration_s": 1.92,
+   "source_name": "Boom 011.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /Boom 011.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.92,
+   "speed": 1.0,
+   "gain_db": -6.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #42 (A4 @ 15.92s, bars16: boom)",
+   "note": ""
+  },
+  {
+   "id": "c025",
+   "event": "«قد يكون مضرًّا» (12.76) — line-2 tick 2/3",
+   "event_time_s": 12.76,
+   "track": "A6",
+   "seq_start_s": 12.92,
+   "seq_end_s": 13.04,
+   "seq_start_tc": "00:00:12:23",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c026",
+   "event": "«قد يكون مضرًّا» (12.76) — line-2 tick 3/3",
+   "event_time_s": 12.76,
+   "track": "A6",
+   "seq_start_s": 13.04,
+   "seq_end_s": 13.56,
+   "seq_start_tc": "00:00:13:01",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c027",
+   "event": "New speaker (host) first text «ما الحاجة إلى» 14.68",
+   "event_time_s": 14.68,
+   "track": "A8",
+   "seq_start_s": 13.8,
+   "seq_end_s": 15.96,
+   "seq_start_tc": "00:00:13:20",
+   "duration_s": 2.16,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.167,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #43 (A7 @ 20.56s, txt21: soft woosh)",
+   "note": ""
+  },
+  {
+   "id": "c028",
+   "event": "«ما الحاجة إلى» (14.68) — line-1 click A",
+   "event_time_s": 14.68,
+   "track": "A5",
+   "seq_start_s": 14.56,
+   "seq_end_s": 14.76,
+   "seq_start_tc": "00:00:14:14",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c029",
+   "event": "«ما الحاجة إلى» (14.68) — line-1 click B",
+   "event_time_s": 14.68,
+   "track": "A5",
+   "seq_start_s": 14.76,
+   "seq_end_s": 15.4,
+   "seq_start_tc": "00:00:14:19",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c030",
+   "event": "«إعادة التموضع؟» (17.80) — line-2 tick 1/3",
+   "event_time_s": 17.8,
+   "track": "A6",
+   "seq_start_s": 17.68,
+   "seq_end_s": 17.96,
+   "seq_start_tc": "00:00:17:17",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c031",
+   "event": "«إعادة التموضع؟» (17.80) — line-2 tick 2/3",
+   "event_time_s": 17.8,
+   "track": "A6",
+   "seq_start_s": 17.96,
+   "seq_end_s": 18.08,
+   "seq_start_tc": "00:00:17:24",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c032",
+   "event": "«إعادة التموضع؟» (17.80) — line-2 tick 3/3",
+   "event_time_s": 17.8,
+   "track": "A6",
+   "seq_start_s": 18.08,
+   "seq_end_s": 18.6,
+   "seq_start_tc": "00:00:18:02",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c033",
+   "event": "Swap → «ما الدافع» (21.08) — line-1 click A",
+   "event_time_s": 21.08,
+   "track": "A5",
+   "seq_start_s": 20.96,
+   "seq_end_s": 21.16,
+   "seq_start_tc": "00:00:20:24",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c034",
+   "event": "Swap → «ما الدافع» (21.08) — line-1 click B",
+   "event_time_s": 21.08,
+   "track": "A5",
+   "seq_start_s": 21.16,
+   "seq_end_s": 21.8,
+   "seq_start_tc": "00:00:21:04",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c035",
+   "event": "Question swap: woosh on line 2 «المحرّك الرئيس؟» 21.76",
+   "event_time_s": 21.76,
+   "track": "A7",
+   "seq_start_s": 21.44,
+   "seq_end_s": 23.16,
+   "seq_start_tc": "00:00:21:11",
+   "duration_s": 1.72,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.066,
+   "source_out_s": 2.616,
+   "speed": 1.47,
+   "gain_db": -9.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    },
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #51 (A7 @ 24.16s, txt24b: soft woosh (sped 1.47x, -9 dB))",
+   "note": ""
+  },
+  {
+   "id": "c036",
+   "event": "«المحرّك الرئيس؟» (21.76) — line-2 tick 1/3",
+   "event_time_s": 21.76,
+   "track": "A6",
+   "seq_start_s": 21.64,
+   "seq_end_s": 21.92,
+   "seq_start_tc": "00:00:21:16",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c037",
+   "event": "«المحرّك الرئيس؟» (21.76) — line-2 tick 2/3",
+   "event_time_s": 21.76,
+   "track": "A6",
+   "seq_start_s": 21.92,
+   "seq_end_s": 22.04,
+   "seq_start_tc": "00:00:21:23",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c038",
+   "event": "«المحرّك الرئيس؟» (21.76) — line-2 tick 3/3",
+   "event_time_s": 21.76,
+   "track": "A6",
+   "seq_start_s": 22.04,
+   "seq_end_s": 22.56,
+   "seq_start_tc": "00:00:22:01",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c039",
+   "event": "Light-leak flash 25.0-25.9 + cut to guest at 25.72",
+   "event_time_s": 25.72,
+   "track": "A7",
+   "seq_start_s": 24.12,
+   "seq_end_s": 28.88,
+   "seq_start_tc": "00:00:24:03",
+   "duration_s": 4.76,
+   "source_name": "Swoosh 03.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Swoosh 03.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 3.906,
+   "speed": 0.8195,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Pitch Shifter",
+     "params_normalized": {
+      "Transpose Ratio": "0.3333333432674408",
+      "Frequency": "0.086868688464164734",
+      "Overlapping": "0.57480734586715698",
+      "Use Default Setting": "0.75",
+      "Use Positive Cents": "0.75"
+     }
+    },
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    },
+    {
+     "effect": "Studio Reverb",
+     "params_normalized": {
+      "Low Frequency Cut": "0.13316600024700165",
+      "High Frequency Cut": "0.29929900169372559",
+      "Width": "0.95999997854232788",
+      "Diffusion": "0.85000002384185791",
+      "Damping": "0.5",
+      "Decay": "0.88845795392990112",
+      "Early Reflections": "0.30000001192092896",
+      "Early Reflections Delay": "0.5",
+      "Dry Output Level": "0.64965558052062988",
+      "Wet Output Level": "0.5",
+      "Is Processing": "0.25125628709793091",
+      "Number of Channels": "0.0625"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #67 (A7 @ 40.72s, trans42: deep pitched swoosh (transition))",
+   "note": ""
+  },
+  {
+   "id": "c040",
+   "event": "«لم يدرس علوم العربية؟» (36.40) — line-1 click A",
+   "event_time_s": 36.4,
+   "track": "A5",
+   "seq_start_s": 36.28,
+   "seq_end_s": 36.48,
+   "seq_start_tc": "00:00:36:07",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c041",
+   "event": "«لم يدرس علوم العربية؟» (36.40) — line-1 click B",
+   "event_time_s": 36.4,
+   "track": "A5",
+   "seq_start_s": 36.48,
+   "seq_end_s": 37.12,
+   "seq_start_tc": "00:00:36:12",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c042",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — pack 10_Riser",
+   "event_time_s": 38.24,
+   "track": "A9",
+   "seq_start_s": 36.68,
+   "seq_end_s": 38.72,
+   "seq_start_tc": "00:00:36:17",
+   "duration_s": 2.04,
+   "source_name": "10_Riser.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /10_Riser.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #98 (A9 @ 73.8s, txt75: riser (pack))",
+   "note": ""
+  },
+  {
+   "id": "c043",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — pack 11_Riser",
+   "event_time_s": 38.24,
+   "track": "A15",
+   "seq_start_s": 37.16,
+   "seq_end_s": 41.2,
+   "seq_start_tc": "00:00:37:04",
+   "duration_s": 4.04,
+   "source_name": "11_Riser.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /11_Riser.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 4.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #99 (A15 @ 74.28s, txt75: riser (pack))",
+   "note": ""
+  },
+  {
+   "id": "c044",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — woosh A7 (0.897x)",
+   "event_time_s": 38.24,
+   "track": "A7",
+   "seq_start_s": 37.52,
+   "seq_end_s": 39.56,
+   "seq_start_tc": "00:00:37:13",
+   "duration_s": 2.04,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.824,
+   "speed": 0.897,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #100 (A7 @ 74.64s, cut75: soft woosh (0.897x))",
+   "note": ""
+  },
+  {
+   "id": "c045",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — pack 01_Whoosh",
+   "event_time_s": 38.24,
+   "track": "A11",
+   "seq_start_s": 37.56,
+   "seq_end_s": 39.56,
+   "seq_start_tc": "00:00:37:14",
+   "duration_s": 2.0,
+   "source_name": "01_Whoosh.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /01_Whoosh.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #101 (A11 @ 74.68s, txt75: whoosh (pack))",
+   "note": ""
+  },
+  {
+   "id": "c046",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — pack 08_Riser",
+   "event_time_s": 38.24,
+   "track": "A10",
+   "seq_start_s": 37.72,
+   "seq_end_s": 41.2,
+   "seq_start_tc": "00:00:37:18",
+   "duration_s": 3.48,
+   "source_name": "08_Riser.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /08_Riser.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 3.52,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #102 (A10 @ 74.84s, txt75: riser (pack))",
+   "note": ""
+  },
+  {
+   "id": "c047",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — pack 24_Shine",
+   "event_time_s": 38.24,
+   "track": "A13",
+   "seq_start_s": 37.8,
+   "seq_end_s": 39.84,
+   "seq_start_tc": "00:00:37:20",
+   "duration_s": 2.04,
+   "source_name": "24_Shine.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /24_Shine.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #103 (A13 @ 74.92s, txt75: shine / shimmer (pack))",
+   "note": ""
+  },
+  {
+   "id": "c048",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — woosh A8 (1.0x)",
+   "event_time_s": 38.24,
+   "track": "A8",
+   "seq_start_s": 37.8,
+   "seq_end_s": 39.56,
+   "seq_start_tc": "00:00:37:20",
+   "duration_s": 1.76,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.76,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #104 (A8 @ 74.92s, cut75: soft woosh)",
+   "note": ""
+  },
+  {
+   "id": "c049",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — pack 02_Whoosh",
+   "event_time_s": 38.24,
+   "track": "A12",
+   "seq_start_s": 37.88,
+   "seq_end_s": 39.76,
+   "seq_start_tc": "00:00:37:22",
+   "duration_s": 1.88,
+   "source_name": "02_Whoosh.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /02_Whoosh.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.88,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #105 (A12 @ 75.0s, txt75: whoosh (pack))",
+   "note": ""
+  },
+  {
+   "id": "c050",
+   "event": "«هذا محال» (38.24) — line-2 tick 1/3",
+   "event_time_s": 38.24,
+   "track": "A6",
+   "seq_start_s": 38.12,
+   "seq_end_s": 38.4,
+   "seq_start_tc": "00:00:38:03",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c051",
+   "event": "CLIMAX 1 «هذا محال» (38.24; bars close 38.88) — pack 12_Impact",
+   "event_time_s": 38.24,
+   "track": "A14",
+   "seq_start_s": 38.2,
+   "seq_end_s": 41.2,
+   "seq_start_tc": "00:00:38:05",
+   "duration_s": 3.0,
+   "source_name": "12_Impact.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /12_Impact.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 3.0,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #107 (A14 @ 75.32s, txt75: impact (pack))",
+   "note": ""
+  },
+  {
+   "id": "c052",
+   "event": "CLIMAX 1 «هذا محال» (38.24) — sub drop",
+   "event_time_s": 38.24,
+   "track": "A3",
+   "seq_start_s": 38.24,
+   "seq_end_s": 44.32,
+   "seq_start_tc": "00:00:38:06",
+   "duration_s": 6.08,
+   "source_name": "Artlist Original - Japanese Scent - Deep Percussion Impact Sub Drop Reverberant.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/01 - المقدمة الأولى | بودكاست ملهم/02-Assets/5-Audio Files/2-SFX/اختيار - هيت وبوم ورايزر/2 - ديب وبوم/Artlist Original - Japanese Scent - Deep Percussion Impact Sub Drop Reverberant.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 6.08,
+   "speed": 1.0,
+   "gain_db": -9.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #41 (A3 @ 15.84s, bars16: sub drop / deep impact)",
+   "note": ""
+  },
+  {
+   "id": "c053",
+   "event": "CLIMAX 1 «هذا محال» (38.24) — boom",
+   "event_time_s": 38.24,
+   "track": "A4",
+   "seq_start_s": 38.32,
+   "seq_end_s": 40.24,
+   "seq_start_tc": "00:00:38:08",
+   "duration_s": 1.92,
+   "source_name": "Boom 011.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /Boom 011.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.92,
+   "speed": 1.0,
+   "gain_db": -6.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #42 (A4 @ 15.92s, bars16: boom)",
+   "note": ""
+  },
+  {
+   "id": "c054",
+   "event": "«هذا محال» (38.24) — line-2 tick 2/3",
+   "event_time_s": 38.24,
+   "track": "A6",
+   "seq_start_s": 38.4,
+   "seq_end_s": 38.52,
+   "seq_start_tc": "00:00:38:10",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c055",
+   "event": "«هذا محال» (38.24) — line-2 tick 3/3",
+   "event_time_s": 38.24,
+   "track": "A6",
+   "seq_start_s": 38.52,
+   "seq_end_s": 39.04,
+   "seq_start_tc": "00:00:38:13",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c056",
+   "event": "Cut to host 40.08 → first host text «ما الحد الأدنى للطالب» 40.72",
+   "event_time_s": 40.72,
+   "track": "A7",
+   "seq_start_s": 39.84,
+   "seq_end_s": 42.0,
+   "seq_start_tc": "00:00:39:21",
+   "duration_s": 2.16,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.167,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #43 (A7 @ 20.56s, txt21: soft woosh)",
+   "note": ""
+  },
+  {
+   "id": "c057",
+   "event": "«ما الحد الأدنى للطالب» (40.72) — line-1 click A",
+   "event_time_s": 40.72,
+   "track": "A5",
+   "seq_start_s": 40.6,
+   "seq_end_s": 40.8,
+   "seq_start_tc": "00:00:40:15",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c058",
+   "event": "«ما الحد الأدنى للطالب» (40.72) — line-1 click B",
+   "event_time_s": 40.72,
+   "track": "A5",
+   "seq_start_s": 40.8,
+   "seq_end_s": 41.44,
+   "seq_start_tc": "00:00:40:20",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c059",
+   "event": "«من اللغة العربية؟» (43.84) — line-2 tick 1/3",
+   "event_time_s": 43.84,
+   "track": "A6",
+   "seq_start_s": 43.72,
+   "seq_end_s": 44.0,
+   "seq_start_tc": "00:00:43:18",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c060",
+   "event": "«من اللغة العربية؟» (43.84) — line-2 tick 2/3",
+   "event_time_s": 43.84,
+   "track": "A6",
+   "seq_start_s": 44.0,
+   "seq_end_s": 44.12,
+   "seq_start_tc": "00:00:44:00",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c061",
+   "event": "«من اللغة العربية؟» (43.84) — line-2 tick 3/3",
+   "event_time_s": 43.84,
+   "track": "A6",
+   "seq_start_s": 44.12,
+   "seq_end_s": 44.64,
+   "seq_start_tc": "00:00:44:03",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c062",
+   "event": "Light-leak flash 46.08-46.60 (peak ~46.20)",
+   "event_time_s": 46.2,
+   "track": "A8",
+   "seq_start_s": 45.24,
+   "seq_end_s": 47.24,
+   "seq_start_tc": "00:00:45:06",
+   "duration_s": 2.0,
+   "source_name": "Swoosh 03.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Swoosh 03.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.793,
+   "speed": 1.3952,
+   "gain_db": -9.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #125 (A7 @ 88.44s, cut89: swoosh (sped 1.395x, -9 dB))",
+   "note": ""
+  },
+  {
+   "id": "c063",
+   "event": "Cut to guest 47.32 → first text «لماذا أدرس» 47.52",
+   "event_time_s": 47.52,
+   "track": "A7",
+   "seq_start_s": 46.64,
+   "seq_end_s": 48.8,
+   "seq_start_tc": "00:00:46:16",
+   "duration_s": 2.16,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.167,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #43 (A7 @ 20.56s, txt21: soft woosh)",
+   "note": ""
+  },
+  {
+   "id": "c064",
+   "event": "«لماذا أدرس» (47.52) — line-1 click A",
+   "event_time_s": 47.52,
+   "track": "A5",
+   "seq_start_s": 47.4,
+   "seq_end_s": 47.6,
+   "seq_start_tc": "00:00:47:10",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c065",
+   "event": "«لماذا أدرس» (47.52) — line-1 click B",
+   "event_time_s": 47.52,
+   "track": "A5",
+   "seq_start_s": 47.6,
+   "seq_end_s": 48.24,
+   "seq_start_tc": "00:00:47:15",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c066",
+   "event": "«العربية أصلًا؟» (48.60) — line-2 tick 1/3",
+   "event_time_s": 48.6,
+   "track": "A6",
+   "seq_start_s": 48.48,
+   "seq_end_s": 48.76,
+   "seq_start_tc": "00:00:48:12",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c067",
+   "event": "«العربية أصلًا؟» (48.60) — line-2 tick 2/3",
+   "event_time_s": 48.6,
+   "track": "A6",
+   "seq_start_s": 48.76,
+   "seq_end_s": 48.88,
+   "seq_start_tc": "00:00:48:19",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c068",
+   "event": "«العربية أصلًا؟» (48.60) — line-2 tick 3/3",
+   "event_time_s": 48.6,
+   "track": "A6",
+   "seq_start_s": 48.88,
+   "seq_end_s": 49.4,
+   "seq_start_tc": "00:00:48:22",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c069",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — pack 10_Riser",
+   "event_time_s": 50.44,
+   "track": "A9",
+   "seq_start_s": 48.88,
+   "seq_end_s": 50.92,
+   "seq_start_tc": "00:00:48:22",
+   "duration_s": 2.04,
+   "source_name": "10_Riser.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /10_Riser.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #98 (A9 @ 73.8s, txt75: riser (pack))",
+   "note": ""
+  },
+  {
+   "id": "c070",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — pack 11_Riser",
+   "event_time_s": 50.44,
+   "track": "A15",
+   "seq_start_s": 49.36,
+   "seq_end_s": 53.4,
+   "seq_start_tc": "00:00:49:09",
+   "duration_s": 4.04,
+   "source_name": "11_Riser.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /11_Riser.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 4.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #99 (A15 @ 74.28s, txt75: riser (pack))",
+   "note": ""
+  },
+  {
+   "id": "c071",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — woosh A7 (0.897x)",
+   "event_time_s": 50.44,
+   "track": "A7",
+   "seq_start_s": 49.72,
+   "seq_end_s": 51.76,
+   "seq_start_tc": "00:00:49:18",
+   "duration_s": 2.04,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.824,
+   "speed": 0.897,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #100 (A7 @ 74.64s, cut75: soft woosh (0.897x))",
+   "note": ""
+  },
+  {
+   "id": "c072",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — pack 01_Whoosh",
+   "event_time_s": 50.44,
+   "track": "A11",
+   "seq_start_s": 49.76,
+   "seq_end_s": 51.76,
+   "seq_start_tc": "00:00:49:19",
+   "duration_s": 2.0,
+   "source_name": "01_Whoosh.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /01_Whoosh.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #101 (A11 @ 74.68s, txt75: whoosh (pack))",
+   "note": ""
+  },
+  {
+   "id": "c073",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — pack 08_Riser",
+   "event_time_s": 50.44,
+   "track": "A10",
+   "seq_start_s": 49.92,
+   "seq_end_s": 53.4,
+   "seq_start_tc": "00:00:49:23",
+   "duration_s": 3.48,
+   "source_name": "08_Riser.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /08_Riser.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 3.52,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #102 (A10 @ 74.84s, txt75: riser (pack))",
+   "note": ""
+  },
+  {
+   "id": "c074",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — pack 24_Shine",
+   "event_time_s": 50.44,
+   "track": "A13",
+   "seq_start_s": 50.0,
+   "seq_end_s": 52.04,
+   "seq_start_tc": "00:00:50:00",
+   "duration_s": 2.04,
+   "source_name": "24_Shine.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /24_Shine.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.04,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #103 (A13 @ 74.92s, txt75: shine / shimmer (pack))",
+   "note": ""
+  },
+  {
+   "id": "c075",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — woosh A8 (1.0x)",
+   "event_time_s": 50.44,
+   "track": "A8",
+   "seq_start_s": 50.0,
+   "seq_end_s": 51.76,
+   "seq_start_tc": "00:00:50:00",
+   "duration_s": 1.76,
+   "source_name": "Woosh 01.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/ 00 - الشيخ الفايز /1 - فيديو تجريبي /02-Assets/8-Resources/project/1 - PR/Woosh 01.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.76,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Lowpass",
+     "params_normalized": {
+      "Cutoff": "0.25"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #104 (A8 @ 74.92s, cut75: soft woosh)",
+   "note": ""
+  },
+  {
+   "id": "c076",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — pack 02_Whoosh",
+   "event_time_s": 50.44,
+   "track": "A12",
+   "seq_start_s": 50.08,
+   "seq_end_s": 51.96,
+   "seq_start_tc": "00:00:50:02",
+   "duration_s": 1.88,
+   "source_name": "02_Whoosh.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /02_Whoosh.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.88,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #105 (A12 @ 75.0s, txt75: whoosh (pack))",
+   "note": ""
+  },
+  {
+   "id": "c077",
+   "event": "«نحن عرب!» (50.44) — line-1 click A",
+   "event_time_s": 50.44,
+   "track": "A5",
+   "seq_start_s": 50.32,
+   "seq_end_s": 50.52,
+   "seq_start_tc": "00:00:50:08",
+   "duration_s": 0.2,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.24,
+   "speed": 1.0,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #7 (A5 @ 3.24s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c078",
+   "event": "CLIMAX 2 «نحن عرب!» (50.44; push-in peak 50.76, bars 51.04) — pack 12_Impact",
+   "event_time_s": 50.44,
+   "track": "A14",
+   "seq_start_s": 50.4,
+   "seq_end_s": 53.4,
+   "seq_start_tc": "00:00:50:10",
+   "duration_s": 3.0,
+   "source_name": "12_Impact.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /12_Impact.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 3.0,
+   "speed": 1.0,
+   "gain_db": -19.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #107 (A14 @ 75.32s, txt75: impact (pack))",
+   "note": ""
+  },
+  {
+   "id": "c079",
+   "event": "«نحن عرب!» (50.44) — line-1 click B",
+   "event_time_s": 50.44,
+   "track": "A5",
+   "seq_start_s": 50.52,
+   "seq_end_s": 51.16,
+   "seq_start_tc": "00:00:50:13",
+   "duration_s": 0.64,
+   "source_name": "Select, Dropdown, Menu_2.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_2.wav",
+   "source_in_s": 0.233,
+   "source_out_s": 0.834,
+   "speed": 0.9483,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #9 (A5 @ 3.44s, txt1a: UI click (text line 1 / single text pop))",
+   "note": ""
+  },
+  {
+   "id": "c080",
+   "event": "«لا نحتاج إلى دراسة علوم العربية» (52.00) + red flash 52.04 — line-2 tick 1/3",
+   "event_time_s": 52.0,
+   "track": "A6",
+   "seq_start_s": 51.88,
+   "seq_end_s": 52.16,
+   "seq_start_tc": "00:00:51:22",
+   "duration_s": 0.28,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 0.243,
+   "speed": 0.913,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #10 (A6 @ 3.68s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c081",
+   "event": "Red flash + «لا نحتاج إلى دراسة علوم العربية» (52.00) — hit after climax 2 (as ref flash77) — sub drop",
+   "event_time_s": 52.0,
+   "track": "A3",
+   "seq_start_s": 52.0,
+   "seq_end_s": 54.28,
+   "seq_start_tc": "00:00:52:00",
+   "duration_s": 2.28,
+   "source_name": "Artlist Original - Japanese Scent - Deep Percussion Impact Sub Drop Reverberant.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/01 - المقدمة الأولى | بودكاست ملهم/02-Assets/5-Audio Files/2-SFX/اختيار - هيت وبوم ورايزر/2 - ديب وبوم/Artlist Original - Japanese Scent - Deep Percussion Impact Sub Drop Reverberant.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 2.28,
+   "speed": 1.0,
+   "gain_db": -9.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 1.2,
+   "copied_from_reference_clip": "study clip #41 (A3 @ 15.84s, bars16: sub drop / deep impact)",
+   "note": "trimmed at sequence end 54.28 + fade-out"
+  },
+  {
+   "id": "c082",
+   "event": "Red flash + «لا نحتاج إلى دراسة علوم العربية» (52.00) — hit after climax 2 (as ref flash77) — boom",
+   "event_time_s": 52.0,
+   "track": "A4",
+   "seq_start_s": 52.08,
+   "seq_end_s": 54.0,
+   "seq_start_tc": "00:00:52:02",
+   "duration_s": 1.92,
+   "source_name": "Boom 011.wav",
+   "source_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بودكاست سراج المعرفة/3 - الريلزات العادية /03-final/Project file \\/Copied_3 - الريلزات العادية /Boom 011.wav",
+   "source_in_s": 0.0,
+   "source_out_s": 1.92,
+   "speed": 1.0,
+   "gain_db": -6.0,
+   "clip_volume_db": 0.0,
+   "effects": [],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #42 (A4 @ 15.92s, bars16: boom)",
+   "note": ""
+  },
+  {
+   "id": "c083",
+   "event": "«لا نحتاج إلى دراسة علوم العربية» (52.00) + red flash 52.04 — line-2 tick 2/3",
+   "event_time_s": 52.0,
+   "track": "A6",
+   "seq_start_s": 52.16,
+   "seq_end_s": 52.28,
+   "seq_start_tc": "00:00:52:04",
+   "duration_s": 0.12,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.243,
+   "source_out_s": 0.359,
+   "speed": 0.8698,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #11 (A6 @ 3.96s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  },
+  {
+   "id": "c084",
+   "event": "«لا نحتاج إلى دراسة علوم العربية» (52.00) + red flash 52.04 — line-2 tick 3/3",
+   "event_time_s": 52.0,
+   "track": "A6",
+   "seq_start_s": 52.28,
+   "seq_end_s": 52.8,
+   "seq_start_tc": "00:00:52:07",
+   "duration_s": 0.52,
+   "source_name": "Select, Dropdown, Menu_5.wav",
+   "source_path": "/Users/user/Desktop/Work/00 - Assets/03 - Audio/SFX/Packs/Botanica v5/🖥️ UI Kit/Button/Select, Dropdown, Menu_5.wav",
+   "source_in_s": 0.359,
+   "source_out_s": 0.754,
+   "speed": 0.789,
+   "gain_db": 0.0,
+   "clip_volume_db": 0.0,
+   "effects": [
+    {
+     "effect": "Bandpass",
+     "params_normalized": {
+      "Cutoff": "0.25",
+      "Q": "0.5"
+     }
+    }
+   ],
+   "fade_in_s": 0.0,
+   "fade_out_s": 0.0,
+   "copied_from_reference_clip": "study clip #13 (A6 @ 4.08s, txt1b: UI tick-triplet (text line 2 word build))",
+   "note": ""
+  }
+ ],
+ "voice_echo": [
+  {
+   "id": "e1",
+   "phrase": "فهو مبتدئًا في الشريعة",
+   "track": "A2",
+   "seq_in_s": 3.8,
+   "seq_out_s": 7.08,
+   "voice_in_s": 3.8,
+   "voice_out_s": 5.44,
+   "nest_length_s": 3.28,
+   "copied_from": "study clip #6 Nested Sequence 02 (opening echo, voice 1.92 + 1.64 tail, duck -13)",
+   "dry_duck": {
+    "track": "A1",
+    "start_s": 3.8,
+    "end_s": 5.44,
+    "gain_db": -13.0
+   },
+   "fade_out_s": 0.0,
+   "pairs_with": "punch-in 3.80 + «في الشريعة» boom",
+   "nest_contents": "A1 audio of V1 media (same mp4 as the sequence) from source 3.800 to 5.440 s placed at 0 in the nest, then silence to 3.28 s so the reverb tail rings",
+   "media_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/02 - المقدمة الثانية/02-Assets/6-After Effects Export/02 - المقدمة الثانية_1 Linked Comp 01.mp4",
+   "gain_db": 0.0,
+   "effects": [
+    {
+     "effect": "Studio Reverb",
+     "params_normalized": {
+      "Low Frequency Cut": "0.051507499068975449",
+      "High Frequency Cut": "0.32432401180267334",
+      "Room Size": "0.29292899370193481",
+      "Width": "0.30000001192092896",
+      "Diffusion": "0.46046620607376099",
+      "Damping": "0",
+      "Decay": "0.4028438925743103",
+      "Early Reflections": "0.40000000596046448",
+      "Early Reflections Delay": "0.5",
+      "Wet Output Level": "0.66716629266738892",
+      "Is Processing": "0.25125628709793091",
+      "Number of Channels": "0.0625"
+     }
+    },
+    {
+     "effect": "FFT Filter",
+     "params_normalized": {
+      "Splines": "0",
+      "FFT Size": "0.061583578586578369",
+      "Window Type": "0.375",
+      "Lock": "0",
+      "Scale": "0",
+      "Frequency Start": "0.00083333335351198912",
+      "Gain Start": "0",
+      "Gain End": "0",
+      "Number of X/Y pairs": "0.0546875"
+     }
+    }
+   ],
+   "seq_in_tc": "00:00:03:20"
+  },
+  {
+   "id": "e2",
+   "phrase": "قد يكون مضرًّا به",
+   "track": "A2",
+   "seq_in_s": 12.04,
+   "seq_out_s": 15.52,
+   "voice_in_s": 12.04,
+   "voice_out_s": 13.88,
+   "nest_length_s": 3.48,
+   "copied_from": "study clip #40 Nested Sequence 03 (bars hit echo, duck -13)",
+   "dry_duck": {
+    "track": "A1",
+    "start_s": 12.04,
+    "end_s": 13.88,
+    "gain_db": -13.0
+   },
+   "fade_out_s": 0.0,
+   "pairs_with": "red tint + sub/boom 12.76; tail rings over cut to host 14.24",
+   "nest_contents": "A1 audio of V1 media (same mp4 as the sequence) from source 12.040 to 13.880 s placed at 0 in the nest, then silence to 3.48 s so the reverb tail rings",
+   "media_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/02 - المقدمة الثانية/02-Assets/6-After Effects Export/02 - المقدمة الثانية_1 Linked Comp 01.mp4",
+   "gain_db": 0.0,
+   "effects": [
+    {
+     "effect": "Studio Reverb",
+     "params_normalized": {
+      "Low Frequency Cut": "0.051507499068975449",
+      "High Frequency Cut": "0.32432401180267334",
+      "Room Size": "0.29292899370193481",
+      "Width": "0.30000001192092896",
+      "Diffusion": "0.46046620607376099",
+      "Damping": "0",
+      "Decay": "0.4028438925743103",
+      "Early Reflections": "0.40000000596046448",
+      "Early Reflections Delay": "0.5",
+      "Wet Output Level": "0.66716629266738892",
+      "Is Processing": "0.25125628709793091",
+      "Number of Channels": "0.0625"
+     }
+    },
+    {
+     "effect": "FFT Filter",
+     "params_normalized": {
+      "Splines": "0",
+      "FFT Size": "0.061583578586578369",
+      "Window Type": "0.375",
+      "Lock": "0",
+      "Scale": "0",
+      "Frequency Start": "0.00083333335351198912",
+      "Gain Start": "0",
+      "Gain End": "0",
+      "Number of X/Y pairs": "0.0546875"
+     }
+    }
+   ],
+   "seq_in_tc": "00:00:12:01"
+  },
+  {
+   "id": "e3",
+   "phrase": "أنّه محال",
+   "track": "A6",
+   "seq_in_s": 39.08,
+   "seq_out_s": 41.8,
+   "voice_in_s": 39.08,
+   "voice_out_s": 39.84,
+   "nest_length_s": 2.72,
+   "copied_from": "study clip #73 Nested Sequence 04 (climax echo on A6, nest 2.72, duck -9)",
+   "dry_duck": {
+    "track": "A1",
+    "start_s": 39.08,
+    "end_s": 39.84,
+    "gain_db": -9.0
+   },
+   "fade_out_s": 0.0,
+   "pairs_with": "CLIMAX 1; tail rings over cut to host 40.08",
+   "nest_contents": "A1 audio of V1 media (same mp4 as the sequence) from source 39.080 to 39.840 s placed at 0 in the nest, then silence to 2.72 s so the reverb tail rings",
+   "media_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/02 - المقدمة الثانية/02-Assets/6-After Effects Export/02 - المقدمة الثانية_1 Linked Comp 01.mp4",
+   "gain_db": 0.0,
+   "effects": [
+    {
+     "effect": "Studio Reverb",
+     "params_normalized": {
+      "Low Frequency Cut": "0.051507499068975449",
+      "High Frequency Cut": "0.32432401180267334",
+      "Room Size": "0.29292899370193481",
+      "Width": "0.30000001192092896",
+      "Diffusion": "0.46046620607376099",
+      "Damping": "0",
+      "Decay": "0.4028438925743103",
+      "Early Reflections": "0.40000000596046448",
+      "Early Reflections Delay": "0.5",
+      "Wet Output Level": "0.66716629266738892",
+      "Is Processing": "0.25125628709793091",
+      "Number of Channels": "0.0625"
+     }
+    },
+    {
+     "effect": "FFT Filter",
+     "params_normalized": {
+      "Splines": "0",
+      "FFT Size": "0.061583578586578369",
+      "Window Type": "0.375",
+      "Lock": "0",
+      "Scale": "0",
+      "Frequency Start": "0.00083333335351198912",
+      "Gain Start": "0",
+      "Gain End": "0",
+      "Number of X/Y pairs": "0.0546875"
+     }
+    }
+   ],
+   "seq_in_tc": "00:00:39:02"
+  },
+  {
+   "id": "e4",
+   "phrase": "نحن عرب",
+   "track": "A2",
+   "seq_in_s": 50.48,
+   "seq_out_s": 53.2,
+   "voice_in_s": 50.48,
+   "voice_out_s": 51.2,
+   "nest_length_s": 2.72,
+   "copied_from": "study clip #112 Nested Sequence 05 (climax-2 echo, duck -8)",
+   "dry_duck": {
+    "track": "A1",
+    "start_s": 50.48,
+    "end_s": 51.2,
+    "gain_db": -8.0
+   },
+   "fade_out_s": 0.0,
+   "pairs_with": "CLIMAX 2",
+   "nest_contents": "A1 audio of V1 media (same mp4 as the sequence) from source 50.480 to 51.200 s placed at 0 in the nest, then silence to 2.72 s so the reverb tail rings",
+   "media_path": "/Users/user/Desktop/Work/01 - معاذ ميديا /3 - عشوائي/بوتكاست ملهم/02 - المقدمة الثانية/02-Assets/6-After Effects Export/02 - المقدمة الثانية_1 Linked Comp 01.mp4",
+   "gain_db": 0.0,
+   "effects": [
+    {
+     "effect": "Studio Reverb",
+     "params_normalized": {
+      "Low Frequency Cut": "0.051507499068975449",
+      "High Frequency Cut": "0.32432401180267334",
+      "Room Size": "0.29292899370193481",
+      "Width": "0.30000001192092896",
+      "Diffusion": "0.46046620607376099",
+      "Damping": "0",
+      "Decay": "0.4028438925743103",
+      "Early Reflections": "0.40000000596046448",
+      "Early Reflections Delay": "0.5",
+      "Wet Output Level": "0.66716629266738892",
+      "Is Processing": "0.25125628709793091",
+      "Number of Channels": "0.0625"
+     }
+    },
+    {
+     "effect": "FFT Filter",
+     "params_normalized": {
+      "Splines": "0",
+      "FFT Size": "0.061583578586578369",
+      "Window Type": "0.375",
+      "Lock": "0",
+      "Scale": "0",
+      "Frequency Start": "0.00083333335351198912",
+      "Gain Start": "0",
+      "Gain End": "0",
+      "Number of X/Y pairs": "0.0546875"
+     }
+    }
+   ],
+   "seq_in_tc": "00:00:50:12"
+  }
+ ],
+ "bed": {
+  "track": "A16",
+  "source_path": "/Users/user/Downloads/باد 3.wav",
+  "seq_start_s": 0.0,
+  "seq_end_s": 54.28,
+  "source_in_s": 7.96,
+  "source_out_s": 62.24,
+  "gain_db": -4.0,
+  "effects": [
+   {
+    "effect": "Lowpass",
+    "params_normalized": {
+     "Cutoff": "0.096098817884922028"
+    }
+   }
+  ],
+  "fades": "none",
+  "copied_from": "study clip #0"
+ },
+ "silent_on_purpose": [
+  {
+   "t": 1.64,
+   "why": "same-speaker jump cut, no text"
+  },
+  {
+   "t": 2.76,
+   "why": "same-speaker jump cut (text covered by its own click)"
+  },
+  {
+   "t": 5.84,
+   "why": "same-speaker cut + slow push-in, no text"
+  },
+  {
+   "t": "14.24-26.56",
+   "why": "slow pan drift"
+  },
+  {
+   "t": "25.72-40.08",
+   "why": "user's slow push-in drift"
+  },
+  {
+   "t": "40.08+",
+   "why": "slow pull-out drift"
+  },
+  {
+   "t": 50.24,
+   "why": "masked audio jump cut inside the guest shot, no visual event"
+  },
+  {
+   "t": 54.24,
+   "why": "cut to black at the end: pad/tails end with the sequence"
+  }
+ ],
+ "verification": "Event times read from the render frame by frame (first visible frame of each text, flash luma peaks, cut frames, motion peaks of zooms); frames dumped with the bundled ffmpeg."
+}

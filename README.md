@@ -14,6 +14,7 @@ lessons learned included.
 |---|---|---|
 | [**mogrt-maker**](skills/mogrt-maker) | Responsive MOGRT templates for Premiere: one CONTROL layer, box follows the text (RTL, grows left), padding grid, true centring, liquid glass that blurs the video in Premiere, In mirrored as Out, Essential Graphics. | ![](skills/mogrt-maker/examples/sheikh-name-lowerthird.gif) |
 | [**calligraphy-writeon**](skills/calligraphy-writeon) | Animates an Arabic calligraphy logo (.ai) as if written with a pen: centre lines computed from the letters, matte strokes, pen line, bounce, particles, caption in the exact PDF font. | ![](skills/calligraphy-writeon/examples/hidayat-writeon.gif) |
+| [**mulhem-intro**](skills/mulhem-intro) | Full workflow for a podcast intro in AE + Premiere: transcript → HTML plan → template text comps, flashes, light leaks, text behind the speaker (cut layer), camera moves on the rule-of-thirds grid, label colours → H.264 → Premiere sound design by three agents (study → decisions → apply) → logo outro grouped with its sounds. | — |
 
 ## Install
 ```bash

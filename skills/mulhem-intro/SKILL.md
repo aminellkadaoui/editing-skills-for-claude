@@ -1,9 +1,9 @@
 ---
 name: mulhem-intro
-description: طريقة شغل مقدمات «بودكاست ملهم» من البداية للتسليم — Build a new intro for the Mulhem podcast (بودكاست ملهم) the same way as intros 1 and 2: transcript → HTML plan → After Effects from the «قالب» template (text comps, flashes, light leaks, ornaments, text behind the speaker via a cut layer, camera moves on the rule-of-thirds grid, label colours per camera) → H.264 render → Premiere sound design (study → decisions → apply agents) → logo outro grouped with its sounds. Use whenever Amine says «مقدمة ملهم»، «المقدمة الثالثة/الجديدة لملهم»، «زي المقدمة الأولى»، «بنفس طريقة مقدمة ملهم»، «SFX زي المقدمة الأولى»، «حط الشعار في الآخر»، or opens a project under بوتكاست ملهم.
+description: «مساعد مقدمات بوتكاست ملهم» — طريقة شغل مقدمات «بودكاست ملهم» من البداية للتسليم — Build a new intro for the Mulhem podcast (بودكاست ملهم) the same way as intros 1 and 2: transcript → HTML plan → After Effects from the «قالب» template (text comps, flashes, light leaks, ornaments, text behind the speaker via a cut layer, camera moves on the rule-of-thirds grid, label colours per camera) → H.264 render → Premiere sound design (study → decisions → apply agents) → logo outro grouped with its sounds. Use whenever Amine says «مقدمة ملهم»، «المقدمة الثالثة/الجديدة لملهم»، «زي المقدمة الأولى»، «بنفس طريقة مقدمة ملهم»، «SFX زي المقدمة الأولى»، «حط الشعار في الآخر»، or opens a project under بوتكاست ملهم.
 ---
 
-# مقدمات «بودكاست ملهم»
+# مساعد مقدمات بوتكاست ملهم
 
 Built from intro 1 (`01 - المقدمة الأولى | بودكاست ملهم`) and intro 2 (`02 - المقدمة الثانية`), Nov–Dec 2026.
 Write to Amine in Arabic. Do only what he names; no camera/creative decisions he didn't ask for.
